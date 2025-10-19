@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">user-profile</string>
+    <string name="app_name">Анкета пользователя</string>
+    <string name="input_name">Введите имя</string>
+    <string name="input_age">Введите возраст</string>
+    <string name="input_gender">Укажите пол</string>
+    <string name="checkbox_sub">Хочу получать новости</string>
+    <string name="error_name_required">Ошибка при вводе имени</string>
+    <string name="male">Мужской</string>
+    <string name="female">Женский</string>
+    <string name="btn">Отправить</string>
+    <string name="name">Имя</string>
+    <string name="age">Возраст</string>
+    <string name="gender">Пол</string>
+    <string name="sub">Подписка</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
 </resources>
